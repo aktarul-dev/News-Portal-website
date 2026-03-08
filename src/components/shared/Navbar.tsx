@@ -10,11 +10,11 @@ import { GiHamburgerMenu } from "react-icons/gi";
 
 const Navbar = () => {
     return (
-        <header className="py-4 shadow-lg">
+        <header className="py-4 shadow-lg ">
             <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center">
                 {/* logo section */}
                 <div>
-                    <Link href="/" className="text-xl font-bold">Daily News</Link>
+                    <Link href="/" className="text-2xl font-bold text-green-500">Daily News</Link>
                 </div>
 
                 {/* desktop button */}
@@ -24,15 +24,15 @@ const Navbar = () => {
                             <NavigationMenuItem>
 
                                 {/* menubar */}
-                                <NavigationMenuLink href="/news" className="hover:text-red-500 font-semibold">News</NavigationMenuLink>
+                                <NavigationMenuLink href="/news" className="hover:text-green-400 font-semibold">News</NavigationMenuLink>
                             </NavigationMenuItem>
 
                             {/* menubar dropdown */}
                             <NavigationMenuItem>
                                 <NavigationMenuTrigger>
-                                    <NavigationMenuLink className="hover:text-red-500 font-semibold">Services</NavigationMenuLink>
+                                    <NavigationMenuLink className="hover:text-green-400 font-semibold">Services</NavigationMenuLink>
                                 </NavigationMenuTrigger>
-                                <NavigationMenuContent className="text-red-500">
+                                <NavigationMenuContent >
                                     <ul>
                                         <li>
                                             <NavigationMenuLink href="/service/web">Web Devlopment</NavigationMenuLink>
@@ -48,11 +48,11 @@ const Navbar = () => {
                             </NavigationMenuItem>
 
                             <NavigationMenuItem>
-                                <NavigationMenuLink href="/about" className="hover:text-red-500 font-semibold">About</NavigationMenuLink>
+                                <NavigationMenuLink href="/about" className="hover:text-green-400 font-semibold">About</NavigationMenuLink>
                             </NavigationMenuItem>
 
                             <NavigationMenuItem>
-                                <NavigationMenuLink href="/contact" className="hover:text-red-500 font-semibold">Contact</NavigationMenuLink>
+                                <NavigationMenuLink href="/contact" className="hover:text-green-400 font-semibold">Contact</NavigationMenuLink>
                             </NavigationMenuItem>
                         </NavigationMenuList>
                     </NavigationMenu>
@@ -64,7 +64,8 @@ const Navbar = () => {
                         <span className="font-semibold">Dark mood</span>
                         <Switch />
                     </div>
-                    <Button variant="default">Login</Button>
+                    <Button variant="default"
+                        className="hover:text-green-400">Login</Button>
                 </div>
 
                 {/* mobaile hamber menu */}
